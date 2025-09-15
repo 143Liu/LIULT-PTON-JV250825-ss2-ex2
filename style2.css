@@ -1,0 +1,11 @@
+ul{
+    list-style: none;
+}
+li{
+    background-color: beige;
+    margin-bottom: 5px;
+    padding: 5px;
+}
+li:hover{
+    background-color: gray;
+}
